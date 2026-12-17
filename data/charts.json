@@ -72,6 +72,26 @@
     },
     {
       "rank": 8,
+      "id": "6VQUpa7xzfKxFC9otdb51L",
+      "name": "Je Pars",
+      "artist": "N'Ken",
+      "image": "https://i.scdn.co/image/ab67616d0000b273fdcae93b8f12cf093e35356c",
+      "preview": null,
+      "spotify_url": "https://open.spotify.com/track/6VQUpa7xzfKxFC9otdb51L",
+      "history": "Last Spot: #9"
+    },
+    {
+      "rank": 9,
+      "id": "5VY8z5foWX4EYFNxSwC0f4",
+      "name": "FIX UP (Ya Ya Ya)",
+      "artist": "Trilla-G",
+      "image": "https://i.scdn.co/image/ab67616d0000b2735e54ce18fc8092a45a7c6b3c",
+      "preview": null,
+      "spotify_url": "https://open.spotify.com/track/5VY8z5foWX4EYFNxSwC0f4",
+      "history": "Last Spot: #10"
+    },
+    {
+      "rank": 10,
       "id": "1mwSOrbZUIE49Z1PQ1GVpU",
       "name": "Papi Chulo",
       "artist": "Binksdrick",
@@ -81,26 +101,6 @@
       "history": "Last Spot: #8"
     },
     {
-      "rank": 9,
-      "id": "6VQUpa7xzfKxFC9otdb51L",
-      "name": "Je Pars",
-      "artist": "N'Ken",
-      "image": "https://i.scdn.co/image/ab67616d0000b273fdcae93b8f12cf093e35356c",
-      "preview": null,
-      "spotify_url": "https://open.spotify.com/track/6VQUpa7xzfKxFC9otdb51L",
-      "history": "Last Spot: #11"
-    },
-    {
-      "rank": 10,
-      "id": "5VY8z5foWX4EYFNxSwC0f4",
-      "name": "FIX UP (Ya Ya Ya)",
-      "artist": "Trilla-G",
-      "image": "https://i.scdn.co/image/ab67616d0000b2735e54ce18fc8092a45a7c6b3c",
-      "preview": null,
-      "spotify_url": "https://open.spotify.com/track/5VY8z5foWX4EYFNxSwC0f4",
-      "history": "Last Spot: #12"
-    },
-    {
       "rank": 11,
       "id": "1cIuAR2SA7TZWLRpTJ78of",
       "name": "Early Morning Freestyle",
@@ -108,7 +108,7 @@
       "image": "https://i.scdn.co/image/ab67616d0000b2733f8fa39649e301f737092848",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/1cIuAR2SA7TZWLRpTJ78of",
-      "history": "Last Spot: #15"
+      "history": "Last Spot: #11"
     },
     {
       "rank": 12,
@@ -118,7 +118,7 @@
       "image": "https://i.scdn.co/image/ab67616d0000b273d04877aa212b0dbd3753cdbb",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/4GWszbYT8dxWulYXzUfjHZ",
-      "history": "Last Spot: #14"
+      "history": "Last Spot: #12"
     },
     {
       "rank": 13,
@@ -132,23 +132,23 @@
     },
     {
       "rank": 14,
-      "id": "75GcGU08QKGCUDs7qghowO",
-      "name": "WYD",
-      "artist": "Real Reel",
-      "image": "https://i.scdn.co/image/ab67616d0000b273e66f74a9770361e969426a97",
-      "preview": null,
-      "spotify_url": "https://open.spotify.com/track/75GcGU08QKGCUDs7qghowO",
-      "history": "Last Spot: #16"
-    },
-    {
-      "rank": 15,
       "id": "6jpFUrJeLRcQN1Ek8AnQe9",
       "name": "Bod\u00e9",
       "artist": "DJ SKYCEE",
       "image": "https://i.scdn.co/image/ab67616d0000b27382cf362cd594d8759fd84c9f",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/6jpFUrJeLRcQN1Ek8AnQe9",
-      "history": "Last Spot: #17"
+      "history": "Last Spot: #15"
+    },
+    {
+      "rank": 15,
+      "id": "75GcGU08QKGCUDs7qghowO",
+      "name": "WYD",
+      "artist": "Real Reel",
+      "image": "https://i.scdn.co/image/ab67616d0000b273e66f74a9770361e969426a97",
+      "preview": null,
+      "spotify_url": "https://open.spotify.com/track/75GcGU08QKGCUDs7qghowO",
+      "history": "Last Spot: #14"
     },
     {
       "rank": 16,
@@ -158,7 +158,7 @@
       "image": "https://i.scdn.co/image/ab67616d0000b273eb8be5cc4855f260b502a8fa",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/05QhrCScAoHiQ3JzSELoBu",
-      "history": "Last Spot: #18"
+      "history": "Last Spot: #16"
     },
     {
       "rank": 17,
@@ -168,47 +168,47 @@
       "image": "https://i.scdn.co/image/ab67616d0000b27335e841552142134a603035e5",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/1hBObue9D10xYDhdg5bvXZ",
-      "history": "Last Spot: #19"
+      "history": "Last Spot: #17"
     },
     {
       "rank": 18,
-      "id": "6SEigAO9wEl4YcrHdCr6eg",
-      "name": "THE KINGSHILL FREEUP",
-      "artist": "DJMJ \u00d7 MV ON DE KEYS",
-      "image": "https://i.scdn.co/image/ab67616d0000b273f2b5821444035810f011c4b0",
-      "preview": null,
-      "spotify_url": "https://open.spotify.com/track/6SEigAO9wEl4YcrHdCr6eg",
-      "history": "Last Spot: #20"
-    },
-    {
-      "rank": 19,
       "id": "36VaBBg3HXKcbWLWzTR7AB",
       "name": "Coming",
       "artist": "Miimii KDS",
       "image": "https://i.scdn.co/image/ab67616d0000b273d686eeebe928d64bc953d606",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/36VaBBg3HXKcbWLWzTR7AB",
-      "history": "Last Spot: #22"
+      "history": "Last Spot: #19"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "id": "79E9dqefdHBKzDMBDdSlYZ",
       "name": "Coming",
       "artist": "Miimii KDS",
       "image": "https://i.scdn.co/image/ab67616d0000b273e94c4b4a40824965c8701bb1",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/79E9dqefdHBKzDMBDdSlYZ",
-      "history": "Last Spot: #21"
+      "history": "Last Spot: #20"
+    },
+    {
+      "rank": 20,
+      "id": "6SEigAO9wEl4YcrHdCr6eg",
+      "name": "THE KINGSHILL FREEUP",
+      "artist": "DJMJ \u00d7 MV ON DE KEYS",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f2b5821444035810f011c4b0",
+      "preview": null,
+      "spotify_url": "https://open.spotify.com/track/6SEigAO9wEl4YcrHdCr6eg",
+      "history": "Last Spot: #18"
     },
     {
       "rank": 21,
-      "id": "6CvAo4C0ESzcCaisR8SZa0",
-      "name": "Cry Me A River",
-      "artist": "Real Reel",
-      "image": "https://i.scdn.co/image/ab67616d0000b273fdea0b041e07e31ada05eb08",
+      "id": "3Y4kz9RKc4d3ipcUUnEbiP",
+      "name": "Dah Wuh She Get",
+      "artist": "Bajan Tube",
+      "image": "https://i.scdn.co/image/ab67616d0000b27379ef85af4154113ac60e3c0f",
       "preview": null,
-      "spotify_url": "https://open.spotify.com/track/6CvAo4C0ESzcCaisR8SZa0",
-      "history": "Last Spot: #23"
+      "spotify_url": "https://open.spotify.com/track/3Y4kz9RKc4d3ipcUUnEbiP",
+      "history": "New"
     },
     {
       "rank": 22,
@@ -218,48 +218,48 @@
       "image": "https://i.scdn.co/image/ab67616d0000b27380e287112a0329c10e582428",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/3fGykIjhYTPbvQJzUeQ1Cq",
-      "history": "Last Spot: #24"
+      "history": "Last Spot: #22"
     },
     {
       "rank": 23,
-      "id": "6fFrQ8ABH6hdU0p4wUCz2u",
-      "name": "Chappa",
-      "artist": "Real Reel",
-      "image": "https://i.scdn.co/image/ab67616d0000b273a538626207c731f6e9b69fb8",
+      "id": "7pC61ditooUmLxw0JoeViF",
+      "name": "Is True",
+      "artist": "Trilla-G",
+      "image": "https://i.scdn.co/image/ab67616d0000b2731f46abbc0530864f93dd7a31",
       "preview": null,
-      "spotify_url": "https://open.spotify.com/track/6fFrQ8ABH6hdU0p4wUCz2u",
-      "history": "Last Spot: #25"
-    },
-    {
-      "rank": 24,
-      "id": "7DR9dBdCgpYcU6s6qMGbGw",
-      "name": "By Cout Tet",
-      "artist": "BlackBoy",
-      "image": "https://i.scdn.co/image/ab67616d0000b273aa42375ca2bd2bd5e5a750e6",
-      "preview": null,
-      "spotify_url": "https://open.spotify.com/track/7DR9dBdCgpYcU6s6qMGbGw",
+      "spotify_url": "https://open.spotify.com/track/7pC61ditooUmLxw0JoeViF",
       "history": "New"
     },
     {
-      "rank": 25,
-      "id": "6sqxKANt9VUAFdkxaeK3dn",
-      "name": "Comic",
+      "rank": 24,
+      "id": "6CvAo4C0ESzcCaisR8SZa0",
+      "name": "Cry Me A River",
       "artist": "Real Reel",
-      "image": "https://i.scdn.co/image/ab67616d0000b2738c26819051bc1ae5c121737e",
+      "image": "https://i.scdn.co/image/ab67616d0000b273fdea0b041e07e31ada05eb08",
       "preview": null,
-      "spotify_url": "https://open.spotify.com/track/6sqxKANt9VUAFdkxaeK3dn",
+      "spotify_url": "https://open.spotify.com/track/6CvAo4C0ESzcCaisR8SZa0",
+      "history": "Last Spot: #21"
+    },
+    {
+      "rank": 25,
+      "id": "5ZLJXWf6plDfSl8YUFMUlj",
+      "name": "Paid In Full",
+      "artist": "BRG Hollywood",
+      "image": "https://i.scdn.co/image/ab67616d0000b2733fb81232c335ec2557f19eaa",
+      "preview": null,
+      "spotify_url": "https://open.spotify.com/track/5ZLJXWf6plDfSl8YUFMUlj",
       "history": "New"
     }
   ],
   "dancehall": [
     {
       "rank": 1,
-      "id": "67FlLqUZqrrt2tS2U7FC28",
-      "name": "Money Walk",
-      "artist": "DJ MAC",
-      "image": "https://i.scdn.co/image/ab67616d0000b273590ae8f5447aaf0d668bc351",
+      "id": "5wMN4AP5487R8AvuxIfIF0",
+      "name": "Van Cleef Pt 3",
+      "artist": "Malie Donn",
+      "image": "https://i.scdn.co/image/ab67616d0000b2734621ae29a0134cfa790a8f18",
       "preview": null,
-      "spotify_url": "https://open.spotify.com/track/67FlLqUZqrrt2tS2U7FC28",
+      "spotify_url": "https://open.spotify.com/track/5wMN4AP5487R8AvuxIfIF0",
       "history": "New"
     },
     {
@@ -270,7 +270,7 @@
       "image": "https://i.scdn.co/image/ab67616d0000b27380e55864fe42c5529ae70fe4",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/1clVoGCwPJ9mnfw9P91tRs",
-      "history": "Last Spot: #3"
+      "history": "Last Spot: #2"
     },
     {
       "rank": 3,
@@ -280,80 +280,50 @@
       "image": "https://i.scdn.co/image/ab67616d0000b27302d43ebec5b2e6acea0dc4f3",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/6bjkO1d4c5lt6iBlvUxZHe",
-      "history": "Last Spot: #4"
+      "history": "Last Spot: #3"
     },
     {
       "rank": 4,
-      "id": "28EwZlymHtjFKzcqGaQKGs",
-      "name": "Like How Yuh Feel",
-      "artist": "Aidonia",
-      "image": "https://i.scdn.co/image/ab67616d0000b273bebed30c1ad70139b7f410db",
+      "id": "67FlLqUZqrrt2tS2U7FC28",
+      "name": "Money Walk",
+      "artist": "DJ MAC",
+      "image": "https://i.scdn.co/image/ab67616d0000b273590ae8f5447aaf0d668bc351",
       "preview": null,
-      "spotify_url": "https://open.spotify.com/track/28EwZlymHtjFKzcqGaQKGs",
-      "history": "Last Spot: #5"
+      "spotify_url": "https://open.spotify.com/track/67FlLqUZqrrt2tS2U7FC28",
+      "history": "Last Spot: #1"
     },
     {
       "rank": 5,
-      "id": "2nOXbX3xbgDSwmun51UDN4",
-      "name": "Honor Roll (feat. Kraff Gad)",
-      "artist": "Masicka",
-      "image": "https://i.scdn.co/image/ab67616d0000b273288d7c2a57134f2eaf4c049c",
-      "preview": null,
-      "spotify_url": "https://open.spotify.com/track/2nOXbX3xbgDSwmun51UDN4",
-      "history": "Last Spot: #6"
-    },
-    {
-      "rank": 6,
       "id": "3n9KcMNRaUluDxwKzZAVA8",
       "name": "Panic",
       "artist": "Vybz Kartel",
       "image": "https://i.scdn.co/image/ab67616d0000b2738fa5003688e272b203a400e7",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/3n9KcMNRaUluDxwKzZAVA8",
-      "history": "Last Spot: #8"
+      "history": "Last Spot: #6"
     },
     {
-      "rank": 7,
-      "id": "3SiemSa4vSJs3535LZTZnA",
-      "name": "Panic",
-      "artist": "Vybz Kartel",
-      "image": "https://i.scdn.co/image/ab67616d0000b2734e7b79d695d60e49c91fbe7f",
-      "preview": null,
-      "spotify_url": "https://open.spotify.com/track/3SiemSa4vSJs3535LZTZnA",
-      "history": "Last Spot: #9"
-    },
-    {
-      "rank": 8,
+      "rank": 6,
       "id": "5hVt9i2AV0LMbxldseAf3a",
       "name": "Life Still a Gwaan",
       "artist": "Popcaan",
       "image": "https://i.scdn.co/image/ab67616d0000b273bf7fa4773b374880505fa95c",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/5hVt9i2AV0LMbxldseAf3a",
-      "history": "Last Spot: #7"
+      "history": "Last Spot: #8"
     },
     {
-      "rank": 9,
-      "id": "3qnRhjylqgWO7fIYpz8Gy0",
-      "name": "1 Psalm (feat. Damian \"Jr. Gong\" Marley)",
-      "artist": "Masicka",
-      "image": "https://i.scdn.co/image/ab67616d0000b273288d7c2a57134f2eaf4c049c",
+      "rank": 7,
+      "id": "28EwZlymHtjFKzcqGaQKGs",
+      "name": "Like How Yuh Feel",
+      "artist": "Aidonia",
+      "image": "https://i.scdn.co/image/ab67616d0000b273bebed30c1ad70139b7f410db",
       "preview": null,
-      "spotify_url": "https://open.spotify.com/track/3qnRhjylqgWO7fIYpz8Gy0",
-      "history": "Last Spot: #12"
+      "spotify_url": "https://open.spotify.com/track/28EwZlymHtjFKzcqGaQKGs",
+      "history": "Last Spot: #4"
     },
     {
-      "rank": 10,
-      "id": "1Q0SAIQM1UwhMo1niXOB5M",
-      "name": "El Classico",
-      "artist": "BabyDaiz",
-      "image": "https://i.scdn.co/image/ab67616d0000b27394388ec709a7ebc0983cba0c",
-      "preview": null,
-      "spotify_url": "https://open.spotify.com/track/1Q0SAIQM1UwhMo1niXOB5M",
-      "history": "New"
-    },
-    {
-      "rank": 11,
+      "rank": 8,
       "id": "74My9unxFHLmvw0ezYZTBO",
       "name": "WUL UP",
       "artist": "Armanii",
@@ -363,34 +333,64 @@
       "history": "Last Spot: #11"
     },
     {
-      "rank": 12,
+      "rank": 9,
+      "id": "3qnRhjylqgWO7fIYpz8Gy0",
+      "name": "1 Psalm (feat. Damian \"Jr. Gong\" Marley)",
+      "artist": "Masicka",
+      "image": "https://i.scdn.co/image/ab67616d0000b273288d7c2a57134f2eaf4c049c",
+      "preview": null,
+      "spotify_url": "https://open.spotify.com/track/3qnRhjylqgWO7fIYpz8Gy0",
+      "history": "Last Spot: #9"
+    },
+    {
+      "rank": 10,
       "id": "5QNkPqJgBEVWp8cOvYnudA",
       "name": "Boasty",
       "artist": "Masicka",
       "image": "https://i.scdn.co/image/ab67616d0000b273f6768c7f20bfd3ea66be11fd",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/5QNkPqJgBEVWp8cOvYnudA",
-      "history": "Last Spot: #13"
+      "history": "Last Spot: #12"
     },
     {
-      "rank": 13,
+      "rank": 11,
       "id": "6VzIfUDr5k02qjAVaT1WTx",
       "name": "Big Glock",
       "artist": "Skillibeng",
       "image": "https://i.scdn.co/image/ab67616d0000b27364ffec3d0ce17448b5d694d6",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/6VzIfUDr5k02qjAVaT1WTx",
-      "history": "Last Spot: #14"
+      "history": "Last Spot: #13"
     },
     {
-      "rank": 14,
+      "rank": 12,
+      "id": "1Q0SAIQM1UwhMo1niXOB5M",
+      "name": "El Classico",
+      "artist": "BabyDaiz",
+      "image": "https://i.scdn.co/image/ab67616d0000b27394388ec709a7ebc0983cba0c",
+      "preview": null,
+      "spotify_url": "https://open.spotify.com/track/1Q0SAIQM1UwhMo1niXOB5M",
+      "history": "Last Spot: #10"
+    },
+    {
+      "rank": 13,
       "id": "71jJryaQacdkuDoULpvS9F",
       "name": "My Turn",
       "artist": "Valiant",
       "image": "https://i.scdn.co/image/ab67616d0000b273f38f17a38ec846ca83ff7cc5",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/71jJryaQacdkuDoULpvS9F",
-      "history": "Last Spot: #16"
+      "history": "Last Spot: #14"
+    },
+    {
+      "rank": 14,
+      "id": "7ze3pUumWFA6j1YuyLd8dW",
+      "name": "Private Party",
+      "artist": "Bonez MC",
+      "image": "https://i.scdn.co/image/ab67616d0000b2735599bcb63ebed78ec3dece11",
+      "preview": null,
+      "spotify_url": "https://open.spotify.com/track/7ze3pUumWFA6j1YuyLd8dW",
+      "history": "New"
     },
     {
       "rank": 15,
@@ -404,13 +404,13 @@
     },
     {
       "rank": 16,
-      "id": "5MyZtmzX0ocYc1vQ6srOug",
-      "name": "Crown Jewel",
-      "artist": "Kraff Gad",
-      "image": "https://i.scdn.co/image/ab67616d0000b273eaef2fc7ec64dade2a48e195",
+      "id": "23AGyyhElbi76BoI8J1DEM",
+      "name": "RoTATe wiTh aMeRiCa FOsTeR, sKiLLiBeNg aNd bEAM",
+      "artist": "Major Lazer",
+      "image": "https://i.scdn.co/image/ab67616d0000b27372824cea6df2a3c09f39770e",
       "preview": null,
-      "spotify_url": "https://open.spotify.com/track/5MyZtmzX0ocYc1vQ6srOug",
-      "history": "Last Spot: #19"
+      "spotify_url": "https://open.spotify.com/track/23AGyyhElbi76BoI8J1DEM",
+      "history": "Last Spot: #18"
     },
     {
       "rank": 17,
@@ -420,16 +420,16 @@
       "image": "https://i.scdn.co/image/ab67616d0000b27385afcda8acc4b34c42094c0e",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/2roMAjSYH4LosdF1VtvCjy",
-      "history": "Last Spot: #18"
+      "history": "Last Spot: #17"
     },
     {
       "rank": 18,
-      "id": "23AGyyhElbi76BoI8J1DEM",
-      "name": "RoTATe wiTh aMeRiCa FOsTeR, sKiLLiBeNg aNd bEAM",
-      "artist": "Major Lazer",
-      "image": "https://i.scdn.co/image/ab67616d0000b27372824cea6df2a3c09f39770e",
+      "id": "3vohqCtAozZw4ifTAtwbxu",
+      "name": "PONGO",
+      "artist": "Rvssian",
+      "image": "https://i.scdn.co/image/ab67616d0000b273471929d6440ffcce9fbcd9e2",
       "preview": null,
-      "spotify_url": "https://open.spotify.com/track/23AGyyhElbi76BoI8J1DEM",
+      "spotify_url": "https://open.spotify.com/track/3vohqCtAozZw4ifTAtwbxu",
       "history": "Last Spot: #20"
     },
     {
@@ -440,79 +440,79 @@
       "image": "https://i.scdn.co/image/ab67616d0000b2739559ca05b5881b2370a0a6a9",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/2orzQOODmU0MrB3ABFT51g",
-      "history": "Last Spot: #17"
+      "history": "Last Spot: #19"
     },
     {
       "rank": 20,
-      "id": "3vohqCtAozZw4ifTAtwbxu",
-      "name": "PONGO",
-      "artist": "Rvssian",
-      "image": "https://i.scdn.co/image/ab67616d0000b273471929d6440ffcce9fbcd9e2",
-      "preview": null,
-      "spotify_url": "https://open.spotify.com/track/3vohqCtAozZw4ifTAtwbxu",
-      "history": "Last Spot: #21"
-    },
-    {
-      "rank": 21,
-      "id": "3GIr72dSNm9hns57QSSHYJ",
-      "name": "Vulnerability",
-      "artist": "Shenseea",
-      "image": "https://i.scdn.co/image/ab67616d0000b2738b55f437485d619e02f23a5d",
-      "preview": null,
-      "spotify_url": "https://open.spotify.com/track/3GIr72dSNm9hns57QSSHYJ",
-      "history": "Last Spot: #22"
-    },
-    {
-      "rank": 22,
       "id": "1fk5Jx5ytAcfc9o1tcrQ1d",
       "name": "Dat Bad",
       "artist": "Byron Messia",
       "image": "https://i.scdn.co/image/ab67616d0000b2734efb9fc160f2507498378f76",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/1fk5Jx5ytAcfc9o1tcrQ1d",
-      "history": "Last Spot: #23"
+      "history": "Last Spot: #22"
     },
     {
-      "rank": 23,
+      "rank": 21,
       "id": "3311IthbC1sdLW8J4GW7Xf",
       "name": "Stay For The Night",
       "artist": "Vybz Kartel",
       "image": "https://i.scdn.co/image/ab67616d0000b2734e7b79d695d60e49c91fbe7f",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/3311IthbC1sdLW8J4GW7Xf",
-      "history": "Last Spot: #24"
+      "history": "Last Spot: #23"
     },
     {
-      "rank": 24,
+      "rank": 22,
       "id": "11Aw02MJGBUKgDAjVdVsyf",
       "name": "WORLD CLASS",
       "artist": "Armanii",
       "image": "https://i.scdn.co/image/ab67616d0000b273bb385a1c7c606c7d5cc367d2",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/11Aw02MJGBUKgDAjVdVsyf",
-      "history": "Last Spot: #25"
+      "history": "Last Spot: #24"
     },
     {
-      "rank": 25,
+      "rank": 23,
       "id": "4YTIDTQX9FOpOx3j1n9Se7",
       "name": "CLAAT!",
       "artist": "Fireboy DML",
       "image": "https://i.scdn.co/image/ab67616d0000b273de1e2aeaab0a31b53c94d1d7",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/4YTIDTQX9FOpOx3j1n9Se7",
-      "history": "Last Spot: #2"
+      "history": "Last Spot: #25"
+    },
+    {
+      "rank": 24,
+      "id": "2qNK4EMGPEj0oku4mMXnwi",
+      "name": "FOREVA",
+      "artist": "Mckay",
+      "image": "https://i.scdn.co/image/ab67616d0000b273a2919928c2f2396c9084a914",
+      "preview": null,
+      "spotify_url": "https://open.spotify.com/track/2qNK4EMGPEj0oku4mMXnwi",
+      "history": "New"
+    },
+    {
+      "rank": 25,
+      "id": "2nOXbX3xbgDSwmun51UDN4",
+      "name": "Honor Roll (feat. Kraff Gad)",
+      "artist": "Masicka",
+      "image": "https://i.scdn.co/image/ab67616d0000b273288d7c2a57134f2eaf4c049c",
+      "preview": null,
+      "spotify_url": "https://open.spotify.com/track/2nOXbX3xbgDSwmun51UDN4",
+      "history": "Last Spot: #5"
     }
   ],
   "soca": [
     {
       "rank": 1,
-      "id": "5KIXAABtxKCD3q2yR754kl",
-      "name": "Sweet",
+      "id": "4O68kpwuO3WAiihrSiyrBs",
+      "name": "Engine",
       "artist": "Voice",
-      "image": "https://i.scdn.co/image/ab67616d0000b273a18bd25155ca5f77f35f7fca",
+      "image": "https://i.scdn.co/image/ab67616d0000b273b85994aefc24ae2104c34550",
       "preview": null,
-      "spotify_url": "https://open.spotify.com/track/5KIXAABtxKCD3q2yR754kl",
-      "history": "Last Spot: #8"
+      "spotify_url": "https://open.spotify.com/track/4O68kpwuO3WAiihrSiyrBs",
+      "history": "New"
     },
     {
       "rank": 2,
@@ -522,17 +522,17 @@
       "image": "https://i.scdn.co/image/ab67616d0000b273026d55839495ceee7b2fad04",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/7x6L5RYgBNVWTGhrImJ00w",
-      "history": "Last Spot: #1"
+      "history": "Last Spot: #2"
     },
     {
       "rank": 3,
-      "id": "66QYcuKEaQV1ozsWMhsvh2",
-      "name": "POWDA POSSE",
-      "artist": "Coutain",
-      "image": "https://i.scdn.co/image/ab67616d0000b2737812c5ed00040316afd57c06",
+      "id": "5KIXAABtxKCD3q2yR754kl",
+      "name": "Sweet",
+      "artist": "Voice",
+      "image": "https://i.scdn.co/image/ab67616d0000b273a18bd25155ca5f77f35f7fca",
       "preview": null,
-      "spotify_url": "https://open.spotify.com/track/66QYcuKEaQV1ozsWMhsvh2",
-      "history": "Last Spot: #3"
+      "spotify_url": "https://open.spotify.com/track/5KIXAABtxKCD3q2yR754kl",
+      "history": "Last Spot: #1"
     },
     {
       "rank": 4,
@@ -546,6 +546,36 @@
     },
     {
       "rank": 5,
+      "id": "6dEquy4zpCGFInjFMJAM6E",
+      "name": "Soca Party",
+      "artist": "Machel Montano",
+      "image": "https://i.scdn.co/image/ab67616d0000b273fd8ef5ad91f95e61353d4ea6",
+      "preview": null,
+      "spotify_url": "https://open.spotify.com/track/6dEquy4zpCGFInjFMJAM6E",
+      "history": "New"
+    },
+    {
+      "rank": 6,
+      "id": "6R3V9NnclmhhRm7bKl0T4A",
+      "name": "BET",
+      "artist": "Erphaan Alves",
+      "image": "https://i.scdn.co/image/ab67616d0000b273d4088844c3e8066d58ca4a04",
+      "preview": null,
+      "spotify_url": "https://open.spotify.com/track/6R3V9NnclmhhRm7bKl0T4A",
+      "history": "Last Spot: #12"
+    },
+    {
+      "rank": 7,
+      "id": "66QYcuKEaQV1ozsWMhsvh2",
+      "name": "POWDA POSSE",
+      "artist": "Coutain",
+      "image": "https://i.scdn.co/image/ab67616d0000b2737812c5ed00040316afd57c06",
+      "preview": null,
+      "spotify_url": "https://open.spotify.com/track/66QYcuKEaQV1ozsWMhsvh2",
+      "history": "Last Spot: #3"
+    },
+    {
+      "rank": 8,
       "id": "7ts7zXbHMlV5fa5Qf6Trcu",
       "name": "Chupidee",
       "artist": "Tano",
@@ -555,7 +585,17 @@
       "history": "Last Spot: #5"
     },
     {
-      "rank": 6,
+      "rank": 9,
+      "id": "0D0psRwjMi2N78Vp7Q8Em5",
+      "name": "Shake",
+      "artist": "Kes",
+      "image": "https://i.scdn.co/image/ab67616d0000b27356956bbf68c2e6912d412735",
+      "preview": null,
+      "spotify_url": "https://open.spotify.com/track/0D0psRwjMi2N78Vp7Q8Em5",
+      "history": "New"
+    },
+    {
+      "rank": 10,
       "id": "7G0bX18WyTAiN2SPVhk5hR",
       "name": "Gyal of the Year",
       "artist": "Voice",
@@ -565,27 +605,7 @@
       "history": "Last Spot: #6"
     },
     {
-      "rank": 7,
-      "id": "47OoXlqF9Sg3D99NlkUUBC",
-      "name": "Down In It",
-      "artist": "Kes",
-      "image": "https://i.scdn.co/image/ab67616d0000b2730684cc6f214f984071772a42",
-      "preview": null,
-      "spotify_url": "https://open.spotify.com/track/47OoXlqF9Sg3D99NlkUUBC",
-      "history": "Last Spot: #7"
-    },
-    {
-      "rank": 8,
-      "id": "103Gi64ddwjOh17uVzNGie",
-      "name": "Old Soul",
-      "artist": "Coutain",
-      "image": "https://i.scdn.co/image/ab67616d0000b273586720d3136ff99616466ca7",
-      "preview": null,
-      "spotify_url": "https://open.spotify.com/track/103Gi64ddwjOh17uVzNGie",
-      "history": "Last Spot: #10"
-    },
-    {
-      "rank": 9,
+      "rank": 11,
       "id": "3JbFgdrziPQVqMZ1PCbKbw",
       "name": "Trouble",
       "artist": "Patrice Roberts",
@@ -595,73 +615,53 @@
       "history": "Last Spot: #9"
     },
     {
-      "rank": 10,
+      "rank": 12,
+      "id": "47OoXlqF9Sg3D99NlkUUBC",
+      "name": "Down In It",
+      "artist": "Kes",
+      "image": "https://i.scdn.co/image/ab67616d0000b2730684cc6f214f984071772a42",
+      "preview": null,
+      "spotify_url": "https://open.spotify.com/track/47OoXlqF9Sg3D99NlkUUBC",
+      "history": "Last Spot: #7"
+    },
+    {
+      "rank": 13,
+      "id": "103Gi64ddwjOh17uVzNGie",
+      "name": "Old Soul",
+      "artist": "Coutain",
+      "image": "https://i.scdn.co/image/ab67616d0000b273586720d3136ff99616466ca7",
+      "preview": null,
+      "spotify_url": "https://open.spotify.com/track/103Gi64ddwjOh17uVzNGie",
+      "history": "Last Spot: #8"
+    },
+    {
+      "rank": 14,
       "id": "15rRi78BPqoHlHguN0DBR2",
       "name": "Potion",
       "artist": "Freetown Collective",
       "image": "https://i.scdn.co/image/ab67616d0000b2730daedf4d0ec2f70e59ee5c97",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/15rRi78BPqoHlHguN0DBR2",
-      "history": "Last Spot: #11"
+      "history": "Last Spot: #10"
     },
     {
-      "rank": 11,
+      "rank": 15,
       "id": "09YN1i8XDAfOwifCSmz81L",
       "name": "Encore",
       "artist": "Machel Montano",
       "image": "https://i.scdn.co/image/ab67616d0000b27343cc7c3481290c24a5a7c7bb",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/09YN1i8XDAfOwifCSmz81L",
-      "history": "Last Spot: #12"
+      "history": "Last Spot: #11"
     },
     {
-      "rank": 12,
-      "id": "6R3V9NnclmhhRm7bKl0T4A",
-      "name": "BET",
-      "artist": "Erphaan Alves",
-      "image": "https://i.scdn.co/image/ab67616d0000b273d4088844c3e8066d58ca4a04",
-      "preview": null,
-      "spotify_url": "https://open.spotify.com/track/6R3V9NnclmhhRm7bKl0T4A",
-      "history": "Last Spot: #13"
-    },
-    {
-      "rank": 13,
-      "id": "22Ja0ADBNuRxkFdxSjF7pB",
-      "name": "Take My Time",
-      "artist": "Mical Teja",
-      "image": "https://i.scdn.co/image/ab67616d0000b2730713c7a569e50d709d2e5d57",
-      "preview": null,
-      "spotify_url": "https://open.spotify.com/track/22Ja0ADBNuRxkFdxSjF7pB",
-      "history": "Last Spot: #16"
-    },
-    {
-      "rank": 14,
+      "rank": 16,
       "id": "46f47faDQRSeZ9kvBvWiSs",
       "name": "Over Do It",
       "artist": "Lyrikal",
       "image": "https://i.scdn.co/image/ab67616d0000b273760b52e8424552ff4cbb668b",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/46f47faDQRSeZ9kvBvWiSs",
-      "history": "Last Spot: #17"
-    },
-    {
-      "rank": 15,
-      "id": "2B6dGcR2VL5jO4vWiwUYLC",
-      "name": "Jabaholic",
-      "artist": "V'ghn",
-      "image": "https://i.scdn.co/image/ab67616d0000b2732a3ccb979b0a84f4f1f5c0a5",
-      "preview": null,
-      "spotify_url": "https://open.spotify.com/track/2B6dGcR2VL5jO4vWiwUYLC",
-      "history": "Last Spot: #15"
-    },
-    {
-      "rank": 16,
-      "id": "1IvU5ZF8jFXW4BklkaI0UJ",
-      "name": "Show Meh",
-      "artist": "Machel Montano",
-      "image": "https://i.scdn.co/image/ab67616d0000b2731448f85464f43cb4a1728849",
-      "preview": null,
-      "spotify_url": "https://open.spotify.com/track/1IvU5ZF8jFXW4BklkaI0UJ",
       "history": "Last Spot: #14"
     },
     {
@@ -672,50 +672,80 @@
       "image": "https://i.scdn.co/image/ab67616d0000b273687b57e3a14d02583e250e6d",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/1K8nv3JvDD8s15dYJbNuo3",
-      "history": "Last Spot: #19"
+      "history": "Last Spot: #17"
     },
     {
       "rank": 18,
-      "id": "0aeNL3zUw3f84e4bAdT9hT",
-      "name": "Plan B",
-      "artist": "Skeng",
-      "image": "https://i.scdn.co/image/ab67616d0000b273f8b416fd2644d7c74b3b7885",
+      "id": "22Ja0ADBNuRxkFdxSjF7pB",
+      "name": "Take My Time",
+      "artist": "Mical Teja",
+      "image": "https://i.scdn.co/image/ab67616d0000b2730713c7a569e50d709d2e5d57",
       "preview": null,
-      "spotify_url": "https://open.spotify.com/track/0aeNL3zUw3f84e4bAdT9hT",
-      "history": "New"
+      "spotify_url": "https://open.spotify.com/track/22Ja0ADBNuRxkFdxSjF7pB",
+      "history": "Last Spot: #13"
     },
     {
       "rank": 19,
+      "id": "2B6dGcR2VL5jO4vWiwUYLC",
+      "name": "Jabaholic",
+      "artist": "V'ghn",
+      "image": "https://i.scdn.co/image/ab67616d0000b2732a3ccb979b0a84f4f1f5c0a5",
+      "preview": null,
+      "spotify_url": "https://open.spotify.com/track/2B6dGcR2VL5jO4vWiwUYLC",
+      "history": "Last Spot: #15"
+    },
+    {
+      "rank": 20,
+      "id": "1IvU5ZF8jFXW4BklkaI0UJ",
+      "name": "Show Meh",
+      "artist": "Machel Montano",
+      "image": "https://i.scdn.co/image/ab67616d0000b2731448f85464f43cb4a1728849",
+      "preview": null,
+      "spotify_url": "https://open.spotify.com/track/1IvU5ZF8jFXW4BklkaI0UJ",
+      "history": "Last Spot: #16"
+    },
+    {
+      "rank": 21,
       "id": "6Y5kihKIBPlKz4rFqYbKhV",
       "name": "Trouble Makers",
       "artist": "Kerwin Du Bois",
       "image": "https://i.scdn.co/image/ab67616d0000b27309264f27ca4eaa14ee5404c1",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/6Y5kihKIBPlKz4rFqYbKhV",
+      "history": "Last Spot: #19"
+    },
+    {
+      "rank": 22,
+      "id": "0aeNL3zUw3f84e4bAdT9hT",
+      "name": "Plan B",
+      "artist": "Skeng",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f8b416fd2644d7c74b3b7885",
+      "preview": null,
+      "spotify_url": "https://open.spotify.com/track/0aeNL3zUw3f84e4bAdT9hT",
       "history": "Last Spot: #18"
     },
     {
-      "rank": 20,
+      "rank": 23,
       "id": "1P3kYEzKZZUIqI2xm2Kdji",
       "name": "Watch Me Work (W.M.W.)",
       "artist": "Nailah Blackman",
       "image": "https://i.scdn.co/image/ab67616d0000b273cd13abde6b7720ac36fd2010",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/1P3kYEzKZZUIqI2xm2Kdji",
-      "history": "Last Spot: #2"
+      "history": "Last Spot: #20"
     },
     {
-      "rank": 21,
+      "rank": 24,
       "id": "7niFlAWhX20Wl0M74yjTnY",
       "name": "Season Open",
       "artist": "Boyzie",
       "image": "https://i.scdn.co/image/ab67616d0000b273e9ad60664a6d18814d2217c0",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/7niFlAWhX20Wl0M74yjTnY",
-      "history": "Last Spot: #20"
+      "history": "Last Spot: #21"
     },
     {
-      "rank": 22,
+      "rank": 25,
       "id": "4ll1TBFA25YK3rrzs6bh4r",
       "name": "Stage Show Refix",
       "artist": "Shornbeats",
@@ -723,151 +753,101 @@
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/4ll1TBFA25YK3rrzs6bh4r",
       "history": "Last Spot: #22"
-    },
-    {
-      "rank": 23,
-      "id": "0CvKSapEIwokRMIDC9bWHb",
-      "name": "Rule You",
-      "artist": "Colton T",
-      "image": "https://i.scdn.co/image/ab67616d0000b2734e8d27c51317c789150c6ecf",
-      "preview": null,
-      "spotify_url": "https://open.spotify.com/track/0CvKSapEIwokRMIDC9bWHb",
-      "history": "Last Spot: #21"
-    },
-    {
-      "rank": 24,
-      "id": "3nrK3NTVyphp4qVQTgCnHn",
-      "name": "Honey",
-      "artist": "Father Philis",
-      "image": "https://i.scdn.co/image/ab67616d0000b2739797cc67be27909bae463ba0",
-      "preview": null,
-      "spotify_url": "https://open.spotify.com/track/3nrK3NTVyphp4qVQTgCnHn",
-      "history": "Last Spot: #23"
-    },
-    {
-      "rank": 25,
-      "id": "1yw5nSA69VSTTAtbOo9Evj",
-      "name": "Ching Ching",
-      "artist": "Jagwa De Champ",
-      "image": "https://i.scdn.co/image/ab67616d0000b2734e71f8f70e998e154a10d49b",
-      "preview": null,
-      "spotify_url": "https://open.spotify.com/track/1yw5nSA69VSTTAtbOo9Evj",
-      "history": "Last Spot: #24"
     }
   ],
   "afrobeats": [
     {
       "rank": 1,
+      "id": "4iJJOsuXC9Y3Xp3wrmfl24",
+      "name": "Heaven Baby (feat. ZAYN)",
+      "artist": "Ayra Starr",
+      "image": "https://i.scdn.co/image/ab67616d0000b2734457e5b19771c406c6edad32",
+      "preview": null,
+      "spotify_url": "https://open.spotify.com/track/4iJJOsuXC9Y3Xp3wrmfl24",
+      "history": "New"
+    },
+    {
+      "rank": 2,
+      "id": "6AtTuFf3UXFFaCVglNwCGw",
+      "name": "IKEBE 3000",
+      "artist": "Blaqbonez",
+      "image": "https://i.scdn.co/image/ab67616d0000b273a38a80a940813a3d3fbcb993",
+      "preview": null,
+      "spotify_url": "https://open.spotify.com/track/6AtTuFf3UXFFaCVglNwCGw",
+      "history": "Last Spot: #23"
+    },
+    {
+      "rank": 3,
       "id": "3AcgT1ZcF0e9YknCUD269u",
       "name": "SLICK",
       "artist": "Victony",
       "image": "https://i.scdn.co/image/ab67616d0000b273b1356b443072b4f8615af24d",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/3AcgT1ZcF0e9YknCUD269u",
-      "history": "Last Spot: #20"
-    },
-    {
-      "rank": 2,
-      "id": "0kosUz0jePvjiz4ctmR6wL",
-      "name": "Dai Dai",
-      "artist": "Shakira",
-      "image": "https://i.scdn.co/image/ab67616d0000b27303cadf1b3fe324c1dc710ed4",
-      "preview": null,
-      "spotify_url": "https://open.spotify.com/track/0kosUz0jePvjiz4ctmR6wL",
       "history": "Last Spot: #1"
     },
     {
-      "rank": 3,
-      "id": "6c2ZcdXHkEFdsNArdJXrHX",
-      "name": "Mi Chico - Official - Jason Derulo x Melody",
-      "artist": "DJ Goja",
-      "image": "https://i.scdn.co/image/ab67616d0000b273a1eddd41334d7100b94e602a",
-      "preview": null,
-      "spotify_url": "https://open.spotify.com/track/6c2ZcdXHkEFdsNArdJXrHX",
-      "history": "Last Spot: #3"
-    },
-    {
       "rank": 4,
-      "id": "1TglprKNjHw9rmTNgVZpUu",
-      "name": "I Know Who I Be",
-      "artist": "Davido",
-      "image": "https://i.scdn.co/image/ab67616d0000b27306a99d1efeda0e4566bbfb92",
-      "preview": null,
-      "spotify_url": "https://open.spotify.com/track/1TglprKNjHw9rmTNgVZpUu",
-      "history": "Last Spot: #24"
-    },
-    {
-      "rank": 5,
-      "id": "5Ca1fyuX04EKHCc8Cnb791",
-      "name": "Eja Meja (feat. Asake)",
-      "artist": "BNXN",
-      "image": "https://i.scdn.co/image/ab67616d0000b2739a7fa1aa096871716cda8bdc",
-      "preview": null,
-      "spotify_url": "https://open.spotify.com/track/5Ca1fyuX04EKHCc8Cnb791",
-      "history": "Last Spot: #23"
-    },
-    {
-      "rank": 6,
-      "id": "6d4YQtaZ7M4WwoYiTC2U06",
-      "name": "If You Like",
-      "artist": "BNXN",
-      "image": "https://i.scdn.co/image/ab67616d0000b273c304f82b70048ac2b0d1b936",
-      "preview": null,
-      "spotify_url": "https://open.spotify.com/track/6d4YQtaZ7M4WwoYiTC2U06",
-      "history": "Last Spot: #21"
-    },
-    {
-      "rank": 7,
       "id": "2aLQ89nVUJgLjn3tlmjaxN",
       "name": "Oh No",
       "artist": "Rema",
       "image": "https://i.scdn.co/image/ab67616d0000b273a9ce410b4847747f5dbb1373",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/2aLQ89nVUJgLjn3tlmjaxN",
-      "history": "Last Spot: #6"
+      "history": "Last Spot: #7"
     },
     {
-      "rank": 8,
+      "rank": 5,
       "id": "4Q7QOaKlr9qGTYkdNqgWxk",
       "name": "CHANEL",
       "artist": "Tyla",
       "image": "https://i.scdn.co/image/ab67616d0000b27371b6298448489f77d1df30bd",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/4Q7QOaKlr9qGTYkdNqgWxk",
-      "history": "Last Spot: #7"
+      "history": "Last Spot: #8"
     },
     {
-      "rank": 9,
+      "rank": 6,
+      "id": "2iz77djY2EC2swPRvRbFco",
+      "name": "TANZANIA",
+      "artist": "Rema",
+      "image": "https://i.scdn.co/image/ab67616d0000b273782a7a03d4e6ee8f27bf76fb",
+      "preview": null,
+      "spotify_url": "https://open.spotify.com/track/2iz77djY2EC2swPRvRbFco",
+      "history": "Last Spot: #22"
+    },
+    {
+      "rank": 7,
       "id": "37BTNKEaW6aUvsKH3O2UUt",
       "name": "B4 B4 (with Mayorkun & FOLA)",
       "artist": "Davido",
       "image": "https://i.scdn.co/image/ab67616d0000b2730e2b0b3bdb38eeddcf7481fe",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/37BTNKEaW6aUvsKH3O2UUt",
-      "history": "Last Spot: #8"
+      "history": "Last Spot: #9"
     },
     {
-      "rank": 10,
-      "id": "3FCIOA44iYIDsjDNeXthc1",
-      "name": "INFERNO",
-      "artist": "Peruzzi",
-      "image": "https://i.scdn.co/image/ab67616d0000b273afcbaf6af8fd000ae60ecd92",
+      "rank": 8,
+      "id": "1ZxXUnXPNUBXVLDXY9rypW",
+      "name": "Feel Alright",
+      "artist": "Rema",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739ebefa6d82086e80e9dacb81",
       "preview": null,
-      "spotify_url": "https://open.spotify.com/track/3FCIOA44iYIDsjDNeXthc1",
-      "history": "Last Spot: #5"
+      "spotify_url": "https://open.spotify.com/track/1ZxXUnXPNUBXVLDXY9rypW",
+      "history": "Last Spot: #20"
     },
     {
-      "rank": 11,
-      "id": "1pLS5FERQjEXlHho6THq1d",
-      "name": "16",
+      "rank": 9,
+      "id": "6d4YQtaZ7M4WwoYiTC2U06",
+      "name": "If You Like",
       "artist": "BNXN",
       "image": "https://i.scdn.co/image/ab67616d0000b273c304f82b70048ac2b0d1b936",
       "preview": null,
-      "spotify_url": "https://open.spotify.com/track/1pLS5FERQjEXlHho6THq1d",
-      "history": "New"
+      "spotify_url": "https://open.spotify.com/track/6d4YQtaZ7M4WwoYiTC2U06",
+      "history": "Last Spot: #6"
     },
     {
-      "rank": 12,
+      "rank": 10,
       "id": "20KiwQQUDsuzAC8AZQJq26",
       "name": "WORSHIP",
       "artist": "Asake",
@@ -877,134 +857,154 @@
       "history": "Last Spot: #12"
     },
     {
-      "rank": 13,
-      "id": "0g6eU8UIg61lsD1zjlYdaT",
-      "name": "my type",
-      "artist": "FOLA",
-      "image": "https://i.scdn.co/image/ab67616d0000b2731e027a1d38745766befb1cbd",
-      "preview": null,
-      "spotify_url": "https://open.spotify.com/track/0g6eU8UIg61lsD1zjlYdaT",
-      "history": "New"
-    },
-    {
-      "rank": 14,
+      "rank": 11,
       "id": "5PU6gIDtiehjkK1iKWU4KR",
       "name": "FRE$H",
       "artist": "Victony",
       "image": "https://i.scdn.co/image/ab67616d0000b273a05fb0f5a67090d2d08e7e98",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/5PU6gIDtiehjkK1iKWU4KR",
-      "history": "Last Spot: #4"
+      "history": "Last Spot: #14"
     },
     {
-      "rank": 15,
+      "rank": 12,
       "id": "6JVQBlA628faJmvQbeyBHT",
       "name": "Chanel (feat. Asake)",
       "artist": "Blaqbonez",
       "image": "https://i.scdn.co/image/ab67616d0000b273b07b7cd48080a222a8429816",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/6JVQBlA628faJmvQbeyBHT",
-      "history": "Last Spot: #2"
-    },
-    {
-      "rank": 16,
-      "id": "5ljTDsyyDKI2xbJOqwOdVU",
-      "name": "Online",
-      "artist": "BNXN",
-      "image": "https://i.scdn.co/image/ab67616d0000b273d6f1b76c4f44530db4cd12d5",
-      "preview": null,
-      "spotify_url": "https://open.spotify.com/track/5ljTDsyyDKI2xbJOqwOdVU",
       "history": "Last Spot: #15"
     },
     {
-      "rank": 17,
-      "id": "3jucj0h0tajme6rUEadmWN",
-      "name": "SHE DID IT AGAIN (feat. Zara Larsson)",
-      "artist": "Tyla",
-      "image": "https://i.scdn.co/image/ab67616d0000b2731b3b814c3566db921e34acd4",
+      "rank": 13,
+      "id": "1TglprKNjHw9rmTNgVZpUu",
+      "name": "I Know Who I Be",
+      "artist": "Davido",
+      "image": "https://i.scdn.co/image/ab67616d0000b27306a99d1efeda0e4566bbfb92",
       "preview": null,
-      "spotify_url": "https://open.spotify.com/track/3jucj0h0tajme6rUEadmWN",
-      "history": "Last Spot: #16"
+      "spotify_url": "https://open.spotify.com/track/1TglprKNjHw9rmTNgVZpUu",
+      "history": "Last Spot: #4"
     },
     {
-      "rank": 18,
-      "id": "2ZIry1Xixcqw4IJExyEKDz",
-      "name": "SHE DID IT AGAIN (feat. Zara Larsson)",
-      "artist": "Tyla",
-      "image": "https://i.scdn.co/image/ab67616d0000b273441fbf593020d8e56eca0fdb",
-      "preview": null,
-      "spotify_url": "https://open.spotify.com/track/2ZIry1Xixcqw4IJExyEKDz",
-      "history": "Last Spot: #17"
-    },
-    {
-      "rank": 19,
+      "rank": 14,
       "id": "2DgmLCX1ojv7lE6xk2PD0H",
       "name": "THAT GIRL!",
       "artist": "Darkoo",
       "image": "https://i.scdn.co/image/ab67616d0000b273a97549613fb7f87cb4d6af66",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/2DgmLCX1ojv7lE6xk2PD0H",
-      "history": "Last Spot: #14"
-    },
-    {
-      "rank": 20,
-      "id": "1ZxXUnXPNUBXVLDXY9rypW",
-      "name": "Feel Alright",
-      "artist": "Rema",
-      "image": "https://i.scdn.co/image/ab67616d0000b2739ebefa6d82086e80e9dacb81",
-      "preview": null,
-      "spotify_url": "https://open.spotify.com/track/1ZxXUnXPNUBXVLDXY9rypW",
       "history": "Last Spot: #19"
     },
     {
+      "rank": 15,
+      "id": "3jucj0h0tajme6rUEadmWN",
+      "name": "SHE DID IT AGAIN (feat. Zara Larsson)",
+      "artist": "Tyla",
+      "image": "https://i.scdn.co/image/ab67616d0000b2731b3b814c3566db921e34acd4",
+      "preview": null,
+      "spotify_url": "https://open.spotify.com/track/3jucj0h0tajme6rUEadmWN",
+      "history": "Last Spot: #17"
+    },
+    {
+      "rank": 16,
+      "id": "2ZIry1Xixcqw4IJExyEKDz",
+      "name": "SHE DID IT AGAIN (feat. Zara Larsson)",
+      "artist": "Tyla",
+      "image": "https://i.scdn.co/image/ab67616d0000b273441fbf593020d8e56eca0fdb",
+      "preview": null,
+      "spotify_url": "https://open.spotify.com/track/2ZIry1Xixcqw4IJExyEKDz",
+      "history": "Last Spot: #18"
+    },
+    {
+      "rank": 17,
+      "id": "0g6eU8UIg61lsD1zjlYdaT",
+      "name": "my type",
+      "artist": "FOLA",
+      "image": "https://i.scdn.co/image/ab67616d0000b2731e027a1d38745766befb1cbd",
+      "preview": null,
+      "spotify_url": "https://open.spotify.com/track/0g6eU8UIg61lsD1zjlYdaT",
+      "history": "Last Spot: #13"
+    },
+    {
+      "rank": 18,
+      "id": "1pLS5FERQjEXlHho6THq1d",
+      "name": "16",
+      "artist": "BNXN",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c304f82b70048ac2b0d1b936",
+      "preview": null,
+      "spotify_url": "https://open.spotify.com/track/1pLS5FERQjEXlHho6THq1d",
+      "history": "Last Spot: #11"
+    },
+    {
+      "rank": 19,
+      "id": "0kosUz0jePvjiz4ctmR6wL",
+      "name": "Dai Dai",
+      "artist": "Shakira",
+      "image": "https://i.scdn.co/image/ab67616d0000b27303cadf1b3fe324c1dc710ed4",
+      "preview": null,
+      "spotify_url": "https://open.spotify.com/track/0kosUz0jePvjiz4ctmR6wL",
+      "history": "Last Spot: #2"
+    },
+    {
+      "rank": 20,
+      "id": "6c2ZcdXHkEFdsNArdJXrHX",
+      "name": "Mi Chico - Official - Jason Derulo x Melody",
+      "artist": "DJ Goja",
+      "image": "https://i.scdn.co/image/ab67616d0000b273a1eddd41334d7100b94e602a",
+      "preview": null,
+      "spotify_url": "https://open.spotify.com/track/6c2ZcdXHkEFdsNArdJXrHX",
+      "history": "Last Spot: #3"
+    },
+    {
       "rank": 21,
+      "id": "5Ca1fyuX04EKHCc8Cnb791",
+      "name": "Eja Meja (feat. Asake)",
+      "artist": "BNXN",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739a7fa1aa096871716cda8bdc",
+      "preview": null,
+      "spotify_url": "https://open.spotify.com/track/5Ca1fyuX04EKHCc8Cnb791",
+      "history": "Last Spot: #5"
+    },
+    {
+      "rank": 22,
+      "id": "3FCIOA44iYIDsjDNeXthc1",
+      "name": "INFERNO",
+      "artist": "Peruzzi",
+      "image": "https://i.scdn.co/image/ab67616d0000b273afcbaf6af8fd000ae60ecd92",
+      "preview": null,
+      "spotify_url": "https://open.spotify.com/track/3FCIOA44iYIDsjDNeXthc1",
+      "history": "Last Spot: #10"
+    },
+    {
+      "rank": 23,
+      "id": "5ljTDsyyDKI2xbJOqwOdVU",
+      "name": "Online",
+      "artist": "BNXN",
+      "image": "https://i.scdn.co/image/ab67616d0000b273d6f1b76c4f44530db4cd12d5",
+      "preview": null,
+      "spotify_url": "https://open.spotify.com/track/5ljTDsyyDKI2xbJOqwOdVU",
+      "history": "Last Spot: #16"
+    },
+    {
+      "rank": 24,
       "id": "46eFAhTemPWwNG0Z8yIsKl",
       "name": "Velvet",
       "artist": "Rema",
       "image": "https://i.scdn.co/image/ab67616d0000b273782a7a03d4e6ee8f27bf76fb",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/46eFAhTemPWwNG0Z8yIsKl",
-      "history": "New"
+      "history": "Last Spot: #21"
     },
     {
-      "rank": 22,
-      "id": "2iz77djY2EC2swPRvRbFco",
-      "name": "TANZANIA",
-      "artist": "Rema",
-      "image": "https://i.scdn.co/image/ab67616d0000b273782a7a03d4e6ee8f27bf76fb",
-      "preview": null,
-      "spotify_url": "https://open.spotify.com/track/2iz77djY2EC2swPRvRbFco",
-      "history": "New"
-    },
-    {
-      "rank": 23,
-      "id": "6AtTuFf3UXFFaCVglNwCGw",
-      "name": "IKEBE 3000",
-      "artist": "Blaqbonez",
-      "image": "https://i.scdn.co/image/ab67616d0000b273a38a80a940813a3d3fbcb993",
-      "preview": null,
-      "spotify_url": "https://open.spotify.com/track/6AtTuFf3UXFFaCVglNwCGw",
-      "history": "Last Spot: #9"
-    },
-    {
-      "rank": 24,
+      "rank": 25,
       "id": "6MFuUHqRLqMoZ1cQf3s6bY",
       "name": "IKEBE 3000",
       "artist": "Blaqbonez",
       "image": "https://i.scdn.co/image/ab67616d0000b2735b0c4d36cbfcc71816349bc3",
       "preview": null,
       "spotify_url": "https://open.spotify.com/track/6MFuUHqRLqMoZ1cQf3s6bY",
-      "history": "Last Spot: #10"
-    },
-    {
-      "rank": 25,
-      "id": "1qObCJRmQydvmwO6Z0BMbK",
-      "name": "TEA",
-      "artist": "Rema",
-      "image": "https://i.scdn.co/image/ab67616d0000b273fb053c289f43a1baa247e1b5",
-      "preview": null,
-      "spotify_url": "https://open.spotify.com/track/1qObCJRmQydvmwO6Z0BMbK",
-      "history": "Last Spot: #11"
+      "history": "Last Spot: #24"
     }
   ]
 }
